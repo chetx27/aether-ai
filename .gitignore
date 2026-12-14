@@ -12,11 +12,16 @@ build/
 .mypy_cache/
 .ruff_cache/
 .coverage
+coverage.xml
 htmlcov/
+.ipynb_checkpoints/
+logs/
+*.log
 
 # Environment & Secrets
 .env
-.env.local
+.env.*
+!.env.example
 *.pem
 *.key
 
@@ -31,14 +36,23 @@ mlruns/
 mlflow.db
 *.sqlite
 *.db
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
 
 # Frontend
 frontend/node_modules/
 frontend/dist/
 frontend/.vite/
+frontend/.eslintcache
+*.tsbuildinfo
 
 # OS & Editors
 .DS_Store
+Thumbs.db
 .vscode/
 .idea/
 *.swp
+*.swo
