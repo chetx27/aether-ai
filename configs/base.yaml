@@ -1,0 +1,26 @@
+# AETHER Base Experiment & Pipeline Configuration
+
+project:
+  name: "AETHER"
+  random_seed: 42
+
+dataset:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  subsets: ["FD001", "FD002", "FD003", "FD004"]
+  default_subset: "FD001"
+  rul_cap: 125
+
+splitting:
+  val_size: 0.20
+  calibration_size: 0.15
+  group_column: "unit_number"
+
+sequence:
+  window_length: 30
+  stride: 1
+  causal: true
+
+mlflow:
+  tracking_uri: "sqlite:///./mlflow.db"
+  experiment_prefix: "aether"
